@@ -1,0 +1,14 @@
+/* The approved three-field booking pattern, shared by secondary pages and the listing modal. */
+body:not(.homepage) .standard-booking-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px;margin-top:25px}
+body:not(.homepage) .standard-booking-form label{display:grid;align-content:start;gap:8px;font-size:13px;font-weight:700;color:#292526}
+body:not(.homepage) .standard-booking-form label:nth-of-type(3),body:not(.homepage) .standard-booking-form .button,body:not(.homepage) .standard-booking-form .form-note,body:not(.homepage) .standard-booking-form .demo-note{grid-column:1/-1}
+body:not(.homepage) .standard-booking-form input,body:not(.homepage) .standard-booking-form select{box-sizing:border-box;width:100%;min-height:50px;border:1px solid #d8c5c4;border-radius:9px;background:#fcf9f8;padding:12px 14px;color:#292526;font:500 13px 'Be Vietnam Pro',Arial,sans-serif}
+body:not(.homepage) .standard-booking-form input:focus,body:not(.homepage) .standard-booking-form select:focus{outline:2px solid #9d1c2380;outline-offset:1px}
+body:not(.homepage) .standard-booking-form .button{width:100%;min-height:54px;justify-self:stretch;margin-top:4px;border-radius:100px;background:#9d1c23;color:#f2d58d;font-weight:700}
+body:not(.homepage) .standard-booking-form .button:hover{background:#72151c;color:#f2d58d}
+body:not(.homepage) .standard-booking-form .form-note{min-height:0;margin:0;color:#72151c}
+body:not(.homepage) .standard-booking-form .demo-note{display:block;margin:0;text-align:center;color:#645456;font-size:11px;line-height:1.5}
+body:not(.homepage) .booking-popup{width:min(620px,calc(100vw - 30px));padding:32px;border-color:#ead9d7;border-radius:20px;box-shadow:0 25px 75px #260b0f40}
+body:not(.homepage) .booking-popup-head h2{color:#72151c;line-height:1.25}
+body:not(.homepage) .booking-popup .standard-booking-form{margin-top:22px}
+@media(max-width:520px){body:not(.homepage) .standard-booking-form{grid-template-columns:1fr}body:not(.homepage) .standard-booking-form label:nth-of-type(3),body:not(.homepage) .standard-booking-form .button,body:not(.homepage) .standard-booking-form .form-note,body:not(.homepage) .standard-booking-form .demo-note{grid-column:auto}body:not(.homepage) .booking-popup{padding:24px}}

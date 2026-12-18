@@ -1,0 +1,9 @@
+/* Shared booking completion dialog across all pages. */
+.booking-thank-you{width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;border:1px solid #ead9d7;border-radius:24px;padding:42px;background:radial-gradient(circle at 100% 0%,#eed6d8 0%,transparent 45%),linear-gradient(135deg,#fff,#fcf9f8 62%,#f8eeee);color:#292526;box-shadow:0 28px 80px #260b0f4d;text-align:center}
+.booking-thank-you::backdrop{background:#221215b8;backdrop-filter:blur(4px)}
+.thank-you-close{position:absolute;top:12px;right:17px;border:0;background:transparent;color:#72151c;font-size:30px;cursor:pointer}
+.thank-you-mark{width:58px;height:58px;margin:0 auto 20px;display:grid;place-items:center;border-radius:50%;background:#9d1c23;color:#f2d58d;font-size:30px}
+.booking-thank-you h2{color:#72151c;font-size:clamp(27px,3vw,35px);line-height:1.25;margin:10px 0 15px}
+.booking-thank-you>p:not(.eyebrow){font-size:15px;line-height:1.7;margin:0 0 15px}
+.booking-thank-you small{display:block;font-size:11px;line-height:1.6;color:#615456}
+.booking-thank-you .thank-you-done{display:block;width:100%;margin-top:28px;border-radius:100px}
